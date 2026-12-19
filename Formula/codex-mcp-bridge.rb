@@ -1,8 +1,8 @@
 class CodexMcpBridge < Formula
   desc "Two-way MCP bridge between Claude and Codex"
   homepage "https://github.com/buidangminh23/codex-mcp-bridge"
-  url "https://registry.npmjs.org/@minhspark/codex-mcp-bridge/-/codex-mcp-bridge-2.8.0.tgz"
-  sha256 "bb79c57a579c4d3cff64dfa657c29eb44d70463c8244db6dc9db81db131804ac"
+  url "https://registry.npmjs.org/@minhspark/codex-mcp-bridge/-/codex-mcp-bridge-2.8.1.tgz"
+  sha256 "e4b34b347d5eae3f8a2b9d0a9625b3d82bd9054277e7470aea1708398269c170"
   license "MIT"
 
   livecheck do
