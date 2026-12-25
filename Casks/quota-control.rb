@@ -1,6 +1,6 @@
 cask "quota-control" do
-  version "0.3.76"
-  sha256 "3fc8acccd416478dd932d6d7cc8fda56b30bdedfc2970cd4997b1b49e655fa74"
+  version "0.3.78"
+  sha256 "41f40cc7c153e68c1a3bb3ccea688162b950037e9062c3c858114678c4051ca7"
 
   url "https://github.com/buidangminh23/quota-control/releases/download/v#{version}/Quota-Control_#{version}_aarch64.dmg"
   name "Quota Control"
